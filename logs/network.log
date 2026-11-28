@@ -1,0 +1,32 @@
+Sat Nov 28 10:30:45 AM IST 2026: SUCCESS - Connectivity to 1.1.1.1
+Sat Nov 28 10:34:08 AM IST 2026: SUCCESS - Connectivity to 1.1.1.1
+Sat Nov 28 10:34:08 AM IST 2026: SUCCESS - DNS resolution for google.com
+Sat Nov 28 10:40:08 AM IST 2026: Connectivity SUCCESS
+Sat Nov 28 10:40:08 AM IST 2026: DNS SUCCESS
+Sat Nov 28 10:40:08 AM IST 2026: IP Configuration Check
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+enp0s1           UP             192.168.64.2/24 fd1a:8296:547e:34e3:e4:52ff:fea8:3367/64 fe80::e4:52ff:fea8:3367/64 
+Sat Nov 28 10:42:39 AM IST 2026: Routing check completed
+default via 192.168.64.1 dev enp0s1 proto dhcp src 192.168.64.2 metric 100 
+192.168.64.0/24 dev enp0s1 proto kernel scope link src 192.168.64.2 metric 100 
+Sat Nov 28 10:45:38 AM IST 2026: Port 443 reachable on google.com
+Sat Nov 28 10:51:17 AM IST 2026: UFW Firewall INACTIVE
+Sat Nov 28 10:58:58 AM IST 2026: Connectivity SUCCESS
+Sat Nov 28 11:00:24 AM IST 2026: Connectivity SUCCESS
+Sat Nov 28 11:00:36 AM IST 2026: DNS SUCCESS
+Sat Nov 28 11:00:42 AM IST 2026: IP Configuration Check
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+enp0s1           UP             192.168.64.2/24 fd1a:8296:547e:34e3:e4:52ff:fea8:3367/64 fe80::e4:52ff:fea8:3367/64 
+Sat Nov 28 11:00:52 AM IST 2026: Routing check completed
+default via 192.168.64.1 dev enp0s1 proto dhcp src 192.168.64.2 metric 100 
+192.168.64.0/24 dev enp0s1 proto kernel scope link src 192.168.64.2 metric 100 
+Sat Nov 28 11:03:17 AM IST 2026: Connectivity SUCCESS
+Sat Nov 28 11:03:25 AM IST 2026: DNS SUCCESS
+Sat Nov 28 11:03:34 AM IST 2026: IP Configuration Check
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+enp0s1           UP             192.168.64.2/24 fd1a:8296:547e:34e3:e4:52ff:fea8:3367/64 fe80::e4:52ff:fea8:3367/64 
+Sat Nov 28 11:03:51 AM IST 2026: Routing check completed
+default via 192.168.64.1 dev enp0s1 proto dhcp src 192.168.64.2 metric 100 
+192.168.64.0/24 dev enp0s1 proto kernel scope link src 192.168.64.2 metric 100 
+Sat Nov 28 11:04:42 AM IST 2026: Port 443 reachable on google.com
+Sat Nov 28 11:04:57 AM IST 2026: UFW Firewall INACTIVE

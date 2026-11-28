@@ -1,0 +1,84 @@
+======================================
+     NETWORK DIAGNOSTIC REPORT
+======================================
+
+Date: Sat Nov 28 10:52:36 AM IST 2026
+Hostname: ubuntu-vm
+
+1. INTERNET CONNECTIVITY
+--------------------------------------
+PING 1.1.1.1 (1.1.1.1) 56(84) bytes of data.
+64 bytes from 1.1.1.1: icmp_seq=1 ttl=58 time=16.0 ms
+64 bytes from 1.1.1.1: icmp_seq=2 ttl=58 time=16.9 ms
+64 bytes from 1.1.1.1: icmp_seq=3 ttl=58 time=16.8 ms
+64 bytes from 1.1.1.1: icmp_seq=4 ttl=58 time=10.3 ms
+
+--- 1.1.1.1 ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3013ms
+rtt min/avg/max/mdev = 10.326/15.005/16.916/2.723 ms
+
+2. DNS RESOLUTION
+--------------------------------------
+Server:		127.0.0.53
+Address:	127.0.0.53#53
+
+Non-authoritative answer:
+Name:	google.com
+Address: 172.217.24.14
+Name:	google.com
+Address: 2404:6800:4007:83b::200e
+
+
+3. IP CONFIGURATION
+--------------------------------------
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+enp0s1           UP             192.168.64.2/24 fd1a:8296:547e:34e3:e4:52ff:fea8:3367/64 fe80::e4:52ff:fea8:3367/64 
+
+4. ROUTING TABLE
+--------------------------------------
+default via 192.168.64.1 dev enp0s1 proto dhcp src 192.168.64.2 metric 100 
+192.168.64.0/24 dev enp0s1 proto kernel scope link src 192.168.64.2 metric 100 
+
+5. LISTENING PORTS
+--------------------------------------
+Netid State  Recv-Q Send-Q                    Local Address:Port  Peer Address:Port
+udp   UNCONN 0      0                            127.0.0.54:53         0.0.0.0:*   
+udp   UNCONN 0      0                         127.0.0.53%lo:53         0.0.0.0:*   
+udp   UNCONN 0      0                               0.0.0.0:35774      0.0.0.0:*   
+udp   UNCONN 0      0                               0.0.0.0:5353       0.0.0.0:*   
+udp   UNCONN 0      0                          192.168.64.2:3702       0.0.0.0:*   
+udp   UNCONN 0      0                       239.255.255.250:3702       0.0.0.0:*   
+udp   UNCONN 0      0                                     *:52023            *:*   
+udp   UNCONN 0      0                                  [::]:5353          [::]:*   
+udp   UNCONN 0      0      [fe80::e4:52ff:fea8:3367]%enp0s1:3702          [::]:*   
+udp   UNCONN 0      0                      [ff02::c]%enp0s1:3702          [::]:*   
+tcp   LISTEN 0      4096                      127.0.0.53%lo:53         0.0.0.0:*   
+tcp   LISTEN 0      4096                          127.0.0.1:631        0.0.0.0:*   
+tcp   LISTEN 0      4096                            0.0.0.0:22         0.0.0.0:*   
+tcp   LISTEN 0      4096                         127.0.0.54:53         0.0.0.0:*   
+tcp   LISTEN 0      4096                              [::1]:631           [::]:*   
+tcp   LISTEN 0      4096                               [::]:22            [::]:*   
+
+6. FIREWALL STATUS
+--------------------------------------
+Status: inactive
+
+7. PREVIOUS DIAGNOSTIC LOGS
+--------------------------------------
+Sat Nov 28 10:30:45 AM IST 2026: SUCCESS - Connectivity to 1.1.1.1
+Sat Nov 28 10:34:08 AM IST 2026: SUCCESS - Connectivity to 1.1.1.1
+Sat Nov 28 10:34:08 AM IST 2026: SUCCESS - DNS resolution for google.com
+Sat Nov 28 10:40:08 AM IST 2026: Connectivity SUCCESS
+Sat Nov 28 10:40:08 AM IST 2026: DNS SUCCESS
+Sat Nov 28 10:40:08 AM IST 2026: IP Configuration Check
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+enp0s1           UP             192.168.64.2/24 fd1a:8296:547e:34e3:e4:52ff:fea8:3367/64 fe80::e4:52ff:fea8:3367/64 
+Sat Nov 28 10:42:39 AM IST 2026: Routing check completed
+default via 192.168.64.1 dev enp0s1 proto dhcp src 192.168.64.2 metric 100 
+192.168.64.0/24 dev enp0s1 proto kernel scope link src 192.168.64.2 metric 100 
+Sat Nov 28 10:45:38 AM IST 2026: Port 443 reachable on google.com
+Sat Nov 28 10:51:17 AM IST 2026: UFW Firewall INACTIVE
+
+======================================
+       REPORT COMPLETED
+======================================
